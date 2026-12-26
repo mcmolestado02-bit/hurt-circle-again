@@ -415,6 +415,8 @@
       "members_group": "// {role}",
       "composer": "message #{channel}"
     },
+   
+    },
     "composer": {
       "style": "console",
       "caret": "block",
