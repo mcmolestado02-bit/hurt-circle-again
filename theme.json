@@ -415,7 +415,7 @@
       "members_group": "// {role}",
       "composer": "message #{channel}"
     },
-   
+    "topbar": {
     },
     "composer": {
       "style": "console",
